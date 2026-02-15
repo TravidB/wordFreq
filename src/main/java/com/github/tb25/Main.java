@@ -48,7 +48,7 @@ public class Main {
             largest = r;
         }
         if(largest != i){
-            WordFreq temp = arr[largest];
+            WordFreq temp = arr[i];
             arr[i] = arr[largest];
             arr[largest] = temp;
 
