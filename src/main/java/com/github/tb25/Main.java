@@ -20,7 +20,28 @@ public class Main {
         WordFreq[] wordFreqs = {happyWord, satisfiedWord, neutralWord, buyAgainWord, terribleWord,
         inconvenientWord, difficultUseWord, easyUseWord, recommendFriendWord, visitStoreWord};
 
+        System.out.println("Max-Heap (by frequency):");
+        for (WordFreq wf : wordFreqs) {
+            System.out.println(wf);
+        }
+    }
+}
 
+public static void builMaxHeap(WordFreq[] arr){
+    int n =  arr.length;
+
+    for(int i = n/2 - 1; i >= 0; i--){
+        maxHeapify(arr, n, i);
+    }
+}
+
+public static void maxHeapify(WordFreq[] arr, int n, int i){
+    int largest = i;
+    int l = 2*i+1;
+    int r = 2*i+2;
+
+    if(l < n && arr[left].frequency  > arr[largest].frequency){
+        largest = l;
     }
 }
 
