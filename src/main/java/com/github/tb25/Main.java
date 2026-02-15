@@ -27,7 +27,7 @@ public class Main {
     }
 }
 
-public static void builMaxHeap(WordFreq[] arr){
+public static void buildMaxHeap(WordFreq[] arr){
     int n =  arr.length;
 
     for(int i = n/2 - 1; i >= 0; i--){
@@ -40,8 +40,11 @@ public static void maxHeapify(WordFreq[] arr, int n, int i){
     int l = 2*i+1;
     int r = 2*i+2;
 
-    if(l < n && arr[left].frequency  > arr[largest].frequency){
+    if(l < n && arr[l].frequency  > arr[largest].frequency){
         largest = l;
+    }
+    if(r < n && arr[r].frequency  > arr[largest].frequency){
+        largest = r;
     }
 }
 
