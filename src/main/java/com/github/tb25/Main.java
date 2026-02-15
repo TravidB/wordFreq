@@ -30,6 +30,6 @@ class WordFreq {
 
     public WordFreq(String word, int frequency) {
         this.word = word;
-        this.frequency = frequency;
+        this.frequency = frequency ;
     }
 }
