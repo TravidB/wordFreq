@@ -32,4 +32,8 @@ class WordFreq {
         this.word = word;
         this.frequency = frequency ;
     }
+
+    public String toString(){
+        return word +  " (" + frequency + ")";
+    }
 }
