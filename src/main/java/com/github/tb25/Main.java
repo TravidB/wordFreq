@@ -46,6 +46,13 @@ public static void maxHeapify(WordFreq[] arr, int n, int i){
     if(r < n && arr[r].frequency  > arr[largest].frequency){
         largest = r;
     }
+    if(largest != i){
+        WordFreq temp = arr[largest];
+        arr[i] = arr[largest];
+        arr[largest] = temp;
+
+        maxHeapify(arr, n, largest);
+    }
 }
 
 class WordFreq {
